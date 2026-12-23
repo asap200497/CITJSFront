@@ -1,0 +1,77 @@
+.containerCenter {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background-color: #9da2aa;
+  padding: 2rem;
+}
+
+.inputField {
+  :global {
+    .ant-input,
+    .ant-input-password input {
+      background-color: #fff !important;
+      color: #000 !important;
+      border-color: #ccc !important;
+    }
+
+    .ant-input::placeholder,
+    .ant-input-password input::placeholder {
+      color: #555 !important;
+      opacity: 1 !important;
+    }
+
+    .ant-input-password {
+      background-color: #fff !important;
+    }
+
+    .ant-input-password-icon {
+      color: #333 !important;
+    }
+  }
+}
+
+.button {
+  :global {
+    .ant-btn {
+      background-color: #1677ff !important;
+      border-color: #1677ff !important;
+      color: #fff !important;
+
+      &:hover {
+        background-color: #4096ff !important;
+        border-color: #4096ff !important;
+      }
+
+      &:focus {
+        background-color: #0958d9 !important;
+        border-color: #0958d9 !important;
+      }
+    }
+  }
+}
+
+.login {
+  margin-top: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  width: 600px;
+
+  form {
+    display: flex;
+    flex-direction: column;
+    width: 90%;
+    gap: 16px;
+  }
+}
+
+@media (max-width: 620px) {
+  .login {
+    width: 90%;
+  }
+}

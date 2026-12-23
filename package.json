@@ -1,0 +1,67 @@
+{
+  "name": "PrintXPRefine",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "dev": "cross-env NODE_OPTIONS=--max_old_space_size=4096 refine dev",
+    "build": "refine build",
+    "start": "refine start",
+    "lint": "next lint",
+    "refine": "refine"
+  },
+  "dependencies": {
+    "@ant-design/icons": "^5.5.1",
+    "@ant-design/nextjs-registry": "^1.0.0",
+    "@refinedev/antd": "^5.46.2",
+    "@refinedev/cli": "^2.16.21",
+    "@refinedev/core": "^4.57.10",
+    "@refinedev/devtools": "^1.1.32",
+    "@refinedev/kbar": "^1.3.6",
+    "@refinedev/mui": "^6.2.2",
+    "@refinedev/nextjs-router": "^6.0.0",
+    "@refinedev/simple-rest": "^5.0.10",
+    "@typescript-eslint/eslint-plugin": "^5.62.0",
+    "antd": "^5.17.0",
+    "cookies": "^0.9.1",
+    "cookies-next": "4.3.0",
+    "cors": "^2.8.5",
+    "file-saver": "^2.0.5",
+    "geist": "^1.4.2",
+    "js-cookie": "^3.0.5",
+    "lucide-react": "^0.511.0",
+    "next": "^14.1.0",
+    "pdfjs-dist": "^5.3.31",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "react-flip-page": "^1.6.4",
+    "react-hot-toast": "^2.5.2",
+    "react-input-mask": "^2.0.4",
+    "react-pageflip": "^2.0.3",
+    "sass": "^1.89.0",
+    "sharp": "^0.34.2",
+    "upload-js": "^2.24.3"
+  },
+  "devDependencies": {
+    "@refinedev/mui": "^6.1.3",
+    "@refinedev/react-router": "^1.0.1",
+    "@types/express": "^5.0.2",
+    "@types/file-saver": "^2.0.7",
+    "@types/js-cookie": "^3.0.6",
+    "@types/node": "^18.16.2",
+    "@types/pdfjs-dist": "^2.10.377",
+    "@types/react": "^18.0.0",
+    "@types/react-dom": "^18.0.0",
+    "@types/react-input-mask": "^3.0.6",
+    "@typescript-eslint/parser": "^5.62.0",
+    "cross-env": "^7.0.3",
+    "eslint": "^8.57.1",
+    "eslint-config-next": "^14.2.30",
+    "typescript": "^5.4.2"
+  },
+  "refine": {
+    "projectId": "O3KfCG-AxE8si-MrV1qm"
+  }
+}

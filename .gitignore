@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+.next/
+out/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+
+# IDE
+.vscode/
+.idea/
+
+# Certificates and cryptographic keys
+*.pem
+*.key
+*.p12
+*.pfx
+
+# SoftHSM
+softhsm2.conf
+tokens/
+
+# Local databases
+*.db
+*.sqlite
+
+# Temporary files
+tmp/
+.DS_Store
